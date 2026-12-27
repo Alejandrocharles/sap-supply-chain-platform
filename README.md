@@ -1,28 +1,42 @@
-# SpiderSystemDeply
+# SpiderSystem — Supply Chain Platform
 
-SpiderSystem is a full-stack web application built as a university project in collaboration with SAP. This repository contains the production deployment used to demo the system.
+Full-stack university project developed in collaboration with SAP University Alliances, Tecnológico de Monterrey, February–June 2025.
 
-## Live Deployment
+## Overview
 
-- Frontend (Vercel): https://spider-system-deply.vercel.app/
-- Backend (Railway): https://spidersystemdeply-production.up.railway.app/ *(usually turned off to save resources)*
+SpiderSystem brings inventory, purchasing and alerts into a web application. The project connects a React interface to an Express REST API and SAP HANA persistence.
 
-### How to Explore the App
+## Architecture
 
-1. Go to the frontend: https://spider-system-deply.vercel.app/
-2. Click on the **“Crear cuenta”** button to access the main flow and view the implemented pages.
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, SAP UI5 Web Components |
+| Backend | Node.js, Express.js, REST APIs |
+| Database | SAP HANA, SQL, stored procedures |
+| Authentication | JWT, bcrypt |
+| Delivery | GitHub Actions, Vercel, Railway |
 
-> Note: Since the backend server is typically offline, actions such as signing up, logging in, or saving data may fail or not persist. The goal of the live deployment is to showcase the interface and overall user flow.
+## Repository structure
 
-## Video Demo
+- `Front2/` — frontend application
+- `Back/` — backend application
+- `Documentos/` — project documentation
+- `.github/` — repository automation
 
-To see the system running with the backend connected to the SAP database:
+## Demo
 
-- Full demo:  
-  https://drive.google.com/file/d/1qTf49JE28YN8uP9Fj9s3c_SMuBV-3-w3/view?usp=sharing
+- [Frontend on Vercel](https://spider-system-deply.vercel.app/)
+- [Backend on Railway](https://spidersystemdeply-production.up.railway.app/)
+- [Full video demonstration](https://drive.google.com/file/d/1qTf49JE28YN8uP9Fj9s3c_SMuBV-3-w3/view?usp=sharing)
 
-## Tech Stack
+The original demonstration instructions suggest selecting **Crear cuenta** to explore the interface. The backend is normally turned off to save resources, so login, registration and data persistence may not work. The video demonstrates the integrated system.
 
-- **Frontend:** React (deployed on Vercel)  
-- **Backend:** Node.js + Express (deployed on Railway)  
-- **Database:** SAP HANA (via SAP services and tools)
+Local setup requires authorized SAP HANA access and environment configuration. Never commit credentials or real business data.
+
+## My contribution
+
+Contributed to the React frontend and Express/SAP HANA integration within a six-person team. Participated in five sprint reviews with SAP and in the deployment workflow.
+
+## Credits
+
+Team project; this repository is a fork of the [original SpiderSystem deployment](https://github.com/EmilioVidal/SpiderSystemDeply). Credit remains with all original contributors. This is an academic demonstrator, not an official SAP product.
